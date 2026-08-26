@@ -57,7 +57,6 @@ class DefaultFirebaseOptions {
     projectId: 'yass-barber-app-da948',
     storageBucket: 'yass-barber-app-da948.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyDkQwPakTfLbZAJ_QQSwPMDiJAvW118gHw',
     appId: '1:920210625491:ios:6bc372db8f9df3477d5526',
@@ -66,7 +65,6 @@ class DefaultFirebaseOptions {
     storageBucket: 'yass-barber-app-da948.firebasestorage.app',
     iosBundleId: 'com.example.yass',
   );
-
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyDkQwPakTfLbZAJ_QQSwPMDiJAvW118gHw',
     appId: '1:920210625491:ios:6bc372db8f9df3477d5526',
