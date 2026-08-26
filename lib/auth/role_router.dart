@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'auth_service.dart';
 import 'login_page.dart';
+import 'package:yass/pages/home.dart';
 
 // TODO: update these import paths to match your actual project structure
 import 'package:yass/pages/client/client_home.dart';
@@ -34,7 +35,7 @@ class RoleRouter extends StatelessWidget {
           case 'barber':
             return const BarberDashboard();
           case 'client':
-            return const ClientDashboard();
+            return const HomePage();
           default:
             // No role found (e.g. user doc missing) — send back to login.
             return const LoginPage();
