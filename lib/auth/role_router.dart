@@ -3,13 +3,11 @@ import 'auth_service.dart';
 import 'login_page.dart';
 import 'package:yass/pages/home.dart';
 
-// TODO: update these import paths to match your actual project structure
-import 'package:yass/pages/client/client_home.dart';
+//import 'package:yass/pages/client/client_home.dart';
 import 'package:yass/pages/barber/barber_dashboard.dart';
 import 'package:yass/pages/admin/admin_dashboard.dart';
 
-/// Looks up the logged-in user's role in Firestore and shows the
-/// matching dashboard. Use this as the destination after login/signup,
+
 /// and as the `home:` of MaterialApp wrapped in an auth check (see AuthGate).
 class RoleRouter extends StatelessWidget {
   const RoleRouter({super.key});
@@ -30,16 +28,12 @@ class RoleRouter extends StatelessWidget {
         final role = snapshot.data;
 
         switch (role) {
-          case 'admin':
-            return const AdminDashboard();
-          case 'barber':
-            return const BarberDashboard();
-          case 'client':
-            return const HomePage();
+          case 'admin': return const AdminDashboard();
+          case 'barber': return const BarberDashboard();
+          case 'client': return const HomePage();
           default:
-            // No role found (e.g. user doc missing) — send back to login.
-            return const LoginPage();
-        }
+            return const LoginPage(); 
+}
       },
     );
   }
